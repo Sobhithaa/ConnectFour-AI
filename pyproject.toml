@@ -1,0 +1,19 @@
+[project]
+name = "connect-four"
+version = "0.1.0"
+description = "Connect Four demonstrating the minimax algorithm and alpha-beta pruning"
+readme = "README.md"
+authors = [
+    { name = "AravindCodesAllDay" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+connect-four = "connect_four.cli:main"
+connect-four-gui = "connect_four.gui:main"
+connect-four-compare = "connect_four.compare:main"
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
